@@ -1,0 +1,53 @@
+# Visual Studio / .NET / C# gitignore
+# https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+
+# Build Folders
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+TestResults/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Resharper
+_ReSharper*/
+*.ReSharper
+*.DotSettings
+
+# MonoDevelop / Xamarin
+*.pidb
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Signing keys
+*.snk
+
+# Rider / VSCode workspace settings (optional)
+.vscode/
+
+# Ignore lock and artifacts
+project.lock.json
+project.fragment.lock.json
+global.json
